@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ bank.name }}</h2>
+
+<table id="branchTable">
+    <thead>
+        <tr>
+            <th>Branch</th>
+            <th>IP</th>
+            <th>Status</th>
+            <th>Latency (ms)</th>
+            <th>Last Down Time</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="/static/script.js"></script>
+<script>
+    loadStatus("{{ bank_id }}");
+    setInterval(() => loadStatus("{{ bank_id }}"), 5000);
+</script>
+{% endblock %}

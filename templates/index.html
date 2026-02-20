@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Select Bank</h2>
+
+<ul>
+    {% for b in banks %}
+        <li><a href="/bank/{{ b }}">{{ b | replace('_', ' ') | capitalize }}</a></li>
+    {% endfor %}
+</ul>
+{% endblock %}

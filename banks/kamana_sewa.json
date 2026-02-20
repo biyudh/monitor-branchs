@@ -1,0 +1,9 @@
+{
+  "name": "Kamana Sewa Bikash Bank",
+  "branches": [
+    {"name": "Hetauda Branch", "ip": "8.8.8.8"},
+    {"name": "Kathmandu Branch", "ip": "10.1.1.2"},
+    {"name": "Birgunj Branch", "ip": "10.1.1.3"}
+  ]
+}
+
